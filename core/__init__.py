@@ -1,0 +1,1 @@
+# CLAUDIA core package
