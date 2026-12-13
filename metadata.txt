@@ -1,0 +1,18 @@
+[general]
+name=CLAUDIA
+qgisMinimumVersion=3.28
+description=Evergreen and deciduous tree cover from two seasons of Sentinel-2, with Sentinel-1 radar and canopy height to tell deciduous trees from grass.
+about=CLAUDIA (Canopy Layer Analysis Using Dual-season Imagery and Amplitude). Tab 1: searches Sentinel-2 L2A through STAC (Earth Search or Copernicus Data Space) in two windows (end of the dry season and end of the rains; Tamaulipas, Mexico, by default), skips passes with too many clouds over the area (SCL), and builds per-pixel median composites of soil-adjusted and other indices (OSAVI, MSAVI2, EVI2, EVI, SAVI, NDVI, NDMI, BSI) on a common 10 m UTM grid, with the number of clear dates per pixel. Tab 2: evergreen = green in both seasons, with optional canopy-water (NDMI) and bare-soil (BSI) filters, and candidate conifers (low NIR, optional minimum elevation from the Copernicus DEM, shaded-slope flag). Tab 3: seasonal green that is not evergreen, confirmed as deciduous woody vegetation with Sentinel-1 VH backscatter in the dry season (Microsoft Planetary Computer RTC, needs a Planetary Computer key) and the WRI/Meta 1 m canopy height map. Tab 4: PDF report with contents and tables in .xlsx / GeoPackage. Thresholds: manual, automatic (Otsu) or metrics only. Default thresholds are starting points, not calibrated values. Interface in Spanish and English. No extra Python dependencies.
+version=0.4.0
+author=Daniel Ibarra-Marinas, Alejandro Fenollar-Rueda, Saida Lucero Contreras Mata, María Cristina Nicolás Rodríguez, Jailene Marlen Jaramillo Pérez
+email=adaniel.ibarra@gmail.com
+tags=sentinel-2,sentinel-1,stac,trees,evergreen,deciduous,osavi,remote sensing,forestry,agriculture
+category=Raster
+experimental=True
+hasProcessingProvider=no
+deprecated=False
+icon=icon.png
+homepage=https://github.com/adanielibarra/claudia
+repository=https://github.com/adanielibarra/claudia
+tracker=https://github.com/adanielibarra/claudia/issues
+changelog=0.4.0: large areas: everything is processed in strips (downloads straight to disk, composites, rules, Otsu on a random sample of the whole area, report), so memory does not grow with the area; pyramids on large rasters; disk estimate before big runs. 0.3.0: new tab 4 Report: A4 PDF with paginated contents, maps, area tables and bars, areas per group (any polygon layer and field), histograms with the thresholds used, data quality, warnings, citation and annexes; tables as .xlsx and GeoPackage written with GDAL. 0.2.0: candidate conifers within the evergreen class (low NIR, optional minimum elevation with the Copernicus DEM GLO-30, shaded-slope flag); dubious class for pixels with too few clear dates; tall / low split with canopy height; connection test for the four data sources; credits as the cover tab with the new logo; three new co-authors. 0.1.0: first version. Tabs Home, 1 Images, 2 Evergreen, 3 Deciduous and Credits.
