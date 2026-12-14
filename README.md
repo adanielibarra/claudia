@@ -4,13 +4,13 @@
 
 "Amplitud" en los dos sentidos: la subida de verdor de secas a lluvias, que separa perenne de caducifolio, y la amplitud de retrodispersión del radar.
 
-Plugin de QGIS (3.28 o superior) para localizar arbolado perenne y caducifolio con Sentinel-2, usando Sentinel-1 y un mapa de altura de dosel para separar los caducifolios del pasto. Versión 0.4.0, experimental. Interfaz en español e inglés. Sin dependencias extra (solo GDAL y numpy, que ya trae QGIS).
+Plugin de QGIS (3.28 o superior) para localizar arbolado perenne y caducifolio con Sentinel-2, usando Sentinel-1 y un mapa de altura de dosel para separar los caducifolios del pasto. Versión 0.4.3, estable. Interfaz en español e inglés. Sin dependencias extra (solo GDAL y numpy, que ya trae QGIS).
 
 Autores: Daniel Ibarra-Marinas, Alejandro Fenollar-Rueda, Saida Lucero Contreras Mata, María Cristina Nicolás Rodríguez y Jailene Marlen Jaramillo Pérez. Facultad de Ingeniería y Ciencias, Universidad Autónoma de Tamaulipas.
 
 ## Instalar
 
-QGIS → Complementos → Administrar e instalar → Instalar a partir de ZIP → `claudia_v0.1.0.zip`. Sale en su propia barra de herramientas, en Complementos → CLAUDIA y en Ráster → CLAUDIA.
+QGIS → Complementos → Administrar e instalar → Instalar a partir de ZIP → `claudia_v0.4.3.zip`. Sale en su propia barra de herramientas, en Complementos → CLAUDIA y en Ráster → CLAUDIA.
 
 ## Pestañas
 
