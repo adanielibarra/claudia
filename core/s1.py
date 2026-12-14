@@ -26,7 +26,7 @@ from .s2 import gdal_path, set_remote_options
 gdal.UseExceptions()
 
 PC_STAC = "https://planetarycomputer.microsoft.com/api/stac/v1"
-PC_TOKEN = "https://planetarycomputer.microsoft.com/api/sas/v1/token/%s"
+PC_SAS_URL = "https://planetarycomputer.microsoft.com/api/sas/v1/token/%s"
 PC_ACCOUNT_PAGE = "https://planetarycomputer.microsoft.com/"
 COLLECTION = "sentinel-1-rtc"
 ASSET = "vh"
@@ -61,7 +61,7 @@ def get_token(key, get_json):
     if not key:
         raise S1Error(tr("s1.nokey"))
     try:
-        js = get_json(PC_TOKEN % COLLECTION,
+        js = get_json(PC_SAS_URL % COLLECTION,
                       {"Ocp-Apim-Subscription-Key": key.strip()})
     except Exception as e:
         raise S1Error(tr("s1.token.fail", e))
